@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f4f4f4; }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.2rem; color: #ccc; }
+
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h2 { margin-bottom: 20px; text-align: center; color: #333; }
+
+    /* About Section */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      text-align: center;
+    }
+    .about img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #333;
+    }
+
+    /* Skills */
+    .skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .skills li {
+      background: #333;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 25px;
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .project-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    /* Resume */
+    .resume a {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    /* Contact */
+    .contact p {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Pranav Anand</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>i m a passionate about my work and currently working on project</h2>
+    <div class="about">
+      <img src="c:\Users\prana\OneDrive\Music\Pictures\WhatsApp Image 2025-08-08 at 22.30.30_7b83957f.jpg" alt="Your Photo">
+      <p>
+        I am a passionate developer with experience in building modern and responsive applications.
+         Skilled in HTML, CSS, Python, Java, React, and Git/GitHub, I enjoy creating clean, efficient,
+          and user-friendly solutions. I am always eger to learn new technologies and collaborate 
+          on projects that solve real-world problems.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>React</li>
+      <li>Git/GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>basic calculator</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="project1.jpg" alt="project 1">
+        <h3>basic calculator</h3>
+        <p>it allows us to caulate arithmatic problems like sums, subtraction, multiply and division.</p>
+      </div>
+      <div class="project-card">
+        <img src="project2.jpg" alt="Project 2">
+        <h3>portfolio website</h3>
+        <p>A personal portfolio showcasing my projects, skills in HTML, CSS, Python, Java, 
+          React, and Git/GitHub with modern design and serves as a space to share my work and
+           journey asa developer..</p>
+      </div>
+      <div class="project-card">
+        <img src="project3.jpg" alt="Project 3">
+        <h3>about solar system</h3>
+        <p>just give one line fact about all the planets in our solar system.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="resume">
+    <h2>Resume</h2>
+    <p style="text-align: center;">
+      <a href="https://1drv.ms/b/c/991d1a098a99902d/EVddhj-hTDtLkE2XyC7S9QwBqNx5GifBBrcE6iQ_KDjdSw?e=jnqBPq" download>Download My Resume (PDF)</a>
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2> +91 705041325</h2>
+    <p>Email: pranavanand8007@gmail.com.com | 
+      Phone: +91 7050413235</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 pranav anand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
